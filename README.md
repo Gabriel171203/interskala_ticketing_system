@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # IT Support Helpdesk Ticketing System
 
 Sistem ticketing berbasis web untuk menangani keluhan atau permintaan support dari karyawan ke tim IT Support. Dibangun menggunakan Laravel 13 dan PostgreSQL dengan fokus pada kemudahan penggunaan, transparansi riwayat (logging), dan desain minimalis profesional.
@@ -91,3 +92,6 @@ Sistem ticketing berbasis web untuk menangani keluhan atau permintaan support da
 
 ---
 Dikembangkan untuk Technical Test - Laravel Developer.
+=======
+# interskala_ticketing_system
+>>>>>>> d0de52c5923be3b4b6dc68a981de38e5c9536f56
